@@ -1,0 +1,22 @@
+{
+  "name": "sabzibazar-backend",
+  "version": "1.0.0",
+  "description": "Backend API for SabziBazar AI - Indian Vegetable & Fruit Shop E-Commerce + POS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node data/seedCatalog.js"
+  },
+  "dependencies": {
+    "cloudinary": "^2.5.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "firebase-admin": "^12.7.0",
+    "mongoose": "^8.8.1",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^6.9.16",
+    "socket.io": "^4.8.1"
+  }
+}
