@@ -32,3 +32,15 @@ A full-stack Indian vegetable & fruit shop management and online ordering applic
    npm install
    npm run dev
    ```
+
+### 3. Run Both Services with Docker (`docker-compose.yml`)
+1. Ensure `backend/.env` and `frontend/.env` are configured from their `.env.example` templates.
+2. Build and start both containers together from the `voice-pos-app` root folder:
+   ```bash
+   docker compose --env-file frontend/.env up --build -d
+   ```
+3. Open **Frontend** at `http://localhost:5173/` and **Backend Health** at `http://localhost:5000/api/health`.
+4. To stop the containers:
+   ```bash
+   docker compose down
+   ```
